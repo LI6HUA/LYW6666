@@ -1,0 +1,4042 @@
+{
+    "PRODUCT_ID": {
+        "addr": "0x00",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "MAF_ID",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "MAJOR_ID",
+            "Bits": "[3:2]",
+            "Start": 2,
+            "End": 3,
+            "Mask": 12,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        },
+        "parameterCnt2": {
+            "Bit Name": "MINOR_ID",
+            "Bits": "[1:0]",
+            "Start": 0,
+            "End": 1,
+            "Mask": 3,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "DEVICE_ID": {
+        "addr": "0x01",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "DEVICE_ID",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "ADDR": {
+        "addr": "0x02",
+        "reset": "0xE0",
+        "description": "I²C address default: 111 (07H)\n001: 01H\n010: 02H\n011: 03H\n100: 04H\n101: 05H\n110: 06H\n111: 07H",
+        "parameterCnt": 2,
+        "parameterCnt0": {
+            "Bit Name": "Address",
+            "Bits": "[7:5]",
+            "Start": 5,
+            "End": 7,
+            "Mask": 224,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "I²C address default: 111 (07H)\n001: 01H\n010: 02H\n011: 03H\n100: 04H\n101: 05H\n110: 06H\n111: 07H"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[4:0]",
+            "Start": 0,
+            "End": 4,
+            "Mask": 31,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "CHG_INPUT1": {
+        "addr": "0x10",
+        "reset": "0x14",
+        "description": "offset: 3.58\nstep: 0.05\nunit:V",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 3.58\nstep: 0.05\nunit:V"
+        }
+    },
+    "CHG_INPUT2": {
+        "addr": "0x11",
+        "reset": "0x2A",
+        "description": "offset: 20\nstep: 15\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 20\nstep: 15\nunit:mA"
+        }
+    },
+    "IIN_LIMIT": {
+        "addr": "0x12",
+        "reset": "0x2A",
+        "description": "offset: 20\nstep: 15\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IIN_LIMIT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 20\nstep: 15\nunit:mA"
+        }
+    },
+    "CHG_IPRE_CHG": {
+        "addr": "0x13",
+        "reset": "0x02",
+        "description": "offset: 1\nstep: 1\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IPRE_CHG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 1\nstep: 1\nunit:mA"
+        }
+    },
+    "CHG_ITERM": {
+        "addr": "0x14",
+        "reset": "0x02",
+        "description": "offset: 1\nstep: 1\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "ITERM",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 1\nstep: 1\nunit:mA"
+        }
+    },
+    "CHG_CC": {
+        "addr": "0x15",
+        "reset": "0x3F",
+        "description": "offset: 2\nstep: 2\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "ICC",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 2\nstep: 2\nunit:mA"
+        }
+    },
+    "CHG_CV": {
+        "addr": "0x16",
+        "reset": "0xC8",
+        "description": "00: 2.5V\n01: 2.7V\n10: 2.8V\n11: 3.0V",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "VPRE",
+            "Bits": "[7:6]",
+            "Start": 6,
+            "End": 7,
+            "Mask": 192,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 2.5V\n01: 2.7V\n10: 2.8V\n11: 3.0V"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[5:4]",
+            "Start": 4,
+            "End": 5,
+            "Mask": 48,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt2": {
+            "Bit Name": "VSYS_REG",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 4.2\nstep: 0.05\nunit:V"
+        }
+    },
+    "CHG_VBAT": {
+        "addr": "0x17",
+        "reset": "0x78",
+        "description": "offset: 3.6\nstep: 0.005\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBAT_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 3.6\nstep: 0.005\nunit:mV"
+        }
+    },
+    "CHG_CFG1": {
+        "addr": "0x18",
+        "reset": "0x89",
+        "description": "0: 100mV\n1: 200mV",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "VRECHG",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: 100mV\n1: 200mV"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[6:4]",
+            "Start": 4,
+            "End": 6,
+            "Mask": 112,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt2": {
+            "Bit Name": "IDISCHARGE",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 200\nstep: 200\nunit:mA"
+        }
+    },
+    "TTOPOFF_UCP": {
+        "addr": "0x19",
+        "reset": "0x42",
+        "description": "offset:0\nstep: 5\nunit:mins",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "TTOP_OFF",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset:0\nstep: 5\nunit:mins"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[3:1]",
+            "Start": 1,
+            "End": 3,
+            "Mask": 14,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt2": {
+            "Bit Name": "IUCP",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: 15mA\n1: 30mA"
+        }
+    },
+    "EN_CTL": {
+        "addr": "0x1A",
+        "reset": "0xF8",
+        "description": "0: Disable thermal loop\n1: Enable thermal loop",
+        "parameterCnt": 7,
+        "parameterCnt0": {
+            "Bit Name": "EN_THERMAL",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable thermal loop\n1: Enable thermal loop"
+        },
+        "parameterCnt1": {
+            "Bit Name": "TJEG",
+            "Bits": "[6:5]",
+            "Start": 5,
+            "End": 6,
+            "Mask": 96,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 50℃\n01: 60℃\n10: 70℃\n11: 80℃"
+        },
+        "parameterCnt2": {
+            "Bit Name": "EN_NTC",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt3": {
+            "Bit Name": "EN_TERM",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt4": {
+            "Bit Name": "TERM_TMR",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt5": {
+            "Bit Name": "EN_ICC_2X",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt6": {
+            "Bit Name": "EN_IIN_REG_2X",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        }
+    },
+    "SYS_CTL1": {
+        "addr": "0x1B",
+        "reset": "0x04",
+        "description": "Reserved",
+        "parameterCnt": 5,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:6]",
+            "Start": 6,
+            "End": 7,
+            "Mask": 192,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt1": {
+            "Bit Name": "TRESPONCE_DEL",
+            "Bits": "[5:4]",
+            "Start": 4,
+            "End": 5,
+            "Mask": 48,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 0s\n01: 1s\n10: 2s\n11: 4s"
+        },
+        "parameterCnt2": {
+            "Bit Name": "TSHIPPING_DLY",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: 1s\n1: 2s"
+        },
+        "parameterCnt3": {
+            "Bit Name": "TRST_DEL",
+            "Bits": "[2:1]",
+            "Start": 1,
+            "End": 2,
+            "Mask": 6,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 6s\n01: 12s\n10: 16s\n11: 20s"
+        },
+        "parameterCnt4": {
+            "Bit Name": "TRST_DUR",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: 2s\n1: 4s"
+        }
+    },
+    "SYS_CTL2": {
+        "addr": "0x1C",
+        "reset": "0xAB",
+        "description": "0: Disable INT pulse output\n1: Enable INT pulse output",
+        "parameterCnt": 7,
+        "parameterCnt0": {
+            "Bit Name": "EN_INT_PULSE",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable INT pulse output\n1: Enable INT pulse output"
+        },
+        "parameterCnt1": {
+            "Bit Name": "TINT_EX_SHIPPING_DEL",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: 100ms\n1: 2s"
+        },
+        "parameterCnt2": {
+            "Bit Name": "EN_BATOCP",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable BATOCP function\n1: Enable BATOCP function"
+        },
+        "parameterCnt3": {
+            "Bit Name": "EN_REVE_CURR",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable one time reverse current online detection"
+        },
+        "parameterCnt4": {
+            "Bit Name": "EN_TIMER",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt5": {
+            "Bit Name": "TCHG",
+            "Bits": "[2:1]",
+            "Start": 1,
+            "End": 2,
+            "Mask": 6,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 8hours\n01: 12hours\n10: 16hours\n11: 20hours"
+        },
+        "parameterCnt6": {
+            "Bit Name": "EN_TMR_2X",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable 2X extended safety timer during PPM and thermal regulation\n1: Enable 2X extended safety timer during PPM and thermal regulation"
+        }
+    },
+    "SYS_CTL3": {
+        "addr": "0x1D",
+        "reset": "0xB7",
+        "description": "Enable loop interrupt when interrupt status is not cleared\n0: Disable\n1: Enable",
+        "parameterCnt": 6,
+        "parameterCnt0": {
+            "Bit Name": "EN_LOOP_INT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "Enable loop interrupt when interrupt status is not cleared\n0: Disable\n1: Enable"
+        },
+        "parameterCnt1": {
+            "Bit Name": "EN_Heartbeat_Mode",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable Heartbeat\n1: Enable Heartbeat"
+        },
+        "parameterCnt2": {
+            "Bit Name": "RESERVED",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt3": {
+            "Bit Name": "VBAT_LOW",
+            "Bits": "[4:3]",
+            "Start": 3,
+            "End": 4,
+            "Mask": 24,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 2.6V\n01: 2.8V\n10: 3.0V\n11: 3.2V"
+        },
+        "parameterCnt4": {
+            "Bit Name": "TWD",
+            "Bits": "[2:1]",
+            "Start": 1,
+            "End": 2,
+            "Mask": 6,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: disable WD\n01: 40s\n10: 80s\n11: 160s"
+        },
+        "parameterCnt5": {
+            "Bit Name": "EN_WD_DISCHG",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        }
+    },
+    "EN&RESET": {
+        "addr": "0x1E",
+        "reset": "0x46",
+        "description": "0: Disable\n1: Enable",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "EN_HIZ",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt1": {
+            "Bit Name": "/CEB",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Charger enable\n1: Charger disable"
+        },
+        "parameterCnt2": {
+            "Bit Name": "EN_DRC",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt3": {
+            "Bit Name": "EN_SHIPPING_MODE",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Enable (BATFET ON)\n1: Turn off (BATFET OFF)"
+        },
+        "parameterCnt4": {
+            "Bit Name": "RESERVED",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt5": {
+            "Bit Name": "CHARGER_EN",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt6": {
+            "Bit Name": "VINDPM_EN",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt7": {
+            "Bit Name": "REG RESET",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Keep current setting\n1: Reset"
+        }
+    },
+    "UART": {
+        "addr": "0x1F",
+        "reset": "0x00",
+        "description": "Force turn on UART function.\n0: not turn on UART\n1: turn on the UART, then auto back to 0",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "FORCE_UART_ON",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "Force turn on UART function.\n0: not turn on UART\n1: turn on the UART, then auto back to 0"
+        },
+        "parameterCnt1": {
+            "Bit Name": "FORCE_UART_OFF",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "Force off if UART is on.\n0: not turn off UART\n1: turn off the UART, then auto back to 0"
+        },
+        "parameterCnt2": {
+            "Bit Name": "RESERVED",
+            "Bits": "[5:0]",
+            "Start": 0,
+            "End": 5,
+            "Mask": 63,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "COMM_TX": {
+        "addr": "0x20",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 2,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt1": {
+            "Bit Name": "TXCRTL",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0000: Reserved\n0100: Normal package\n0101: Precharge package\n0110: UART requeset package\n1010: Liquid Inlet Detection Package\n0001/0010/0011/0111-1111(1010除外): Custimize package"
+        }
+    },
+    "COMM_RX": {
+        "addr": "0x21",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 2,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RXCRTL",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0000: Reserved\n0100: Ship mode package (Request LC go to ship mode)\n0101: Restart package (Request LC restart)\n0110: UART requeset package (Request UART communication)\n1010: Receive Liquid Inlet Detection Package\n0001/0010/0011/0111-1111(1010除外): Receive Custimize package"
+        }
+    },
+    "STAT0": {
+        "addr": "0x30",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 7,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt1": {
+            "Bit Name": "CHG_STAT",
+            "Bits": "[6:5]",
+            "Start": 5,
+            "End": 6,
+            "Mask": 96,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "00: Not Charging\n01: Precharge\n10: CC Charge\n11: Charge done"
+        },
+        "parameterCnt2": {
+            "Bit Name": "PPM_STAT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: No PPM\n1: In PPM"
+        },
+        "parameterCnt3": {
+            "Bit Name": "PG_STAT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: Power fail\n1: Power good"
+        },
+        "parameterCnt4": {
+            "Bit Name": "THERMAL_STAT",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: No thermal regulation\n1: In thermal regulation"
+        },
+        "parameterCnt5": {
+            "Bit Name": "DIRECT_MODE_STAT",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: not in direct mode\n1: in direct mode"
+        },
+        "parameterCnt6": {
+            "Bit Name": "RESERVED",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "STAT1": {
+        "addr": "0x31",
+        "reset": "0x00",
+        "description": "0: Not at shippingmode state\n1: At shippingmode state",
+        "parameterCnt": 5,
+        "parameterCnt0": {
+            "Bit Name": "SHIPMODE_STAT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not at shippingmode state\n1: At shippingmode state"
+        },
+        "parameterCnt1": {
+            "Bit Name": "UART_STAT",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not in UART MODE\n1: In UART MODE"
+        },
+        "parameterCnt2": {
+            "Bit Name": "PLUG_STAT",
+            "Bits": "[5:4]",
+            "Start": 4,
+            "End": 5,
+            "Mask": 48,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "00: Plug out\n01: Abnormal Plug in\n10: illegal Power\n11: Plug in"
+        },
+        "parameterCnt3": {
+            "Bit Name": "BAT_LOW_COMM_STAT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: Vbat higher than system prevoltage(2.6V~3.2V)\n1: Vbat lower than system prevoltage(2.6V~3.2V)"
+        },
+        "parameterCnt4": {
+            "Bit Name": "RESERVED",
+            "Bits": "[2:0]",
+            "Start": 0,
+            "End": 2,
+            "Mask": 7,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "STAT2": {
+        "addr": "0x32",
+        "reset": "0x00",
+        "description": "0: VIN is good\n1: VIN is OVP/UVLO",
+        "parameterCnt": 7,
+        "parameterCnt0": {
+            "Bit Name": "VINOVP/UVLO",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: VIN is good\n1: VIN is OVP/UVLO"
+        },
+        "parameterCnt1": {
+            "Bit Name": "THERMAL_SD",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: IC not in thermal shutdown\n1: IC in thermal shutdown"
+        },
+        "parameterCnt2": {
+            "Bit Name": "SAFETY_TIMER_OUT",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: No Safety timer out\n1: Safety timer out"
+        },
+        "parameterCnt3": {
+            "Bit Name": "IUCP_STAT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: IBAT＞IUCP\n1: IBAT＜IUCP"
+        },
+        "parameterCnt4": {
+            "Bit Name": "TOPOFF_ACTIVE",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: Top off timer not counting\n1: Top off timer counting"
+        },
+        "parameterCnt5": {
+            "Bit Name": "LC_TX_BUSY",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: COMM is Not busy STAT between LC and BB\n1: COMM is Busy STAT between LC and BB"
+        },
+        "parameterCnt6": {
+            "Bit Name": "RESERVED",
+            "Bits": "[1:0]",
+            "Start": 0,
+            "End": 1,
+            "Mask": 3,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "INT0": {
+        "addr": "0x33",
+        "reset": "0x00",
+        "description": "0: Not trigger\n1: Trigger",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "CHARGING STATUS INT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt1": {
+            "Bit Name": "EOC_INT",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt2": {
+            "Bit Name": "PPM_INT",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt3": {
+            "Bit Name": "PG_INT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt4": {
+            "Bit Name": "THERMAL_STAT_INT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt5": {
+            "Bit Name": "DRC_STAT_INT",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt6": {
+            "Bit Name": "VINDPM_INT",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt7": {
+            "Bit Name": "TOP_OFF_TIMER_INT",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        }
+    },
+    "INT1": {
+        "addr": "0x34",
+        "reset": "0x00",
+        "description": "0: Not trigger\n1: Trigger",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "VIN_FAULT_INT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt1": {
+            "Bit Name": "THERMAL_SD_INT",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt2": {
+            "Bit Name": "BAT_FAULT_INT",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt3": {
+            "Bit Name": "SAFETY_TIMER_OUT_INT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt4": {
+            "Bit Name": "NTC_FAULT_INT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt5": {
+            "Bit Name": "DRC_Iin_current limit_INT",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt6": {
+            "Bit Name": "DRC_UC_INT",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt7": {
+            "Bit Name": "DRC_RCP_INT",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        }
+    },
+    "INT2": {
+        "addr": "0x35",
+        "reset": "0x00",
+        "description": "0: Not trigger\n1: Trigger",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "PWR_2_COMM_INT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt1": {
+            "Bit Name": "COMM_2_PWR_INT",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt2": {
+            "Bit Name": "ILLEGAL_POWER_INT",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt3": {
+            "Bit Name": "PLUG_OUT_INT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt4": {
+            "Bit Name": "PLUG_IN_INT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt5": {
+            "Bit Name": "BAT_SYS_PRE_INT",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt6": {
+            "Bit Name": "NTC_STAT_CHANGE_INT",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt7": {
+            "Bit Name": "RESERVED",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "INT3": {
+        "addr": "0x36",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt1": {
+            "Bit Name": "Liquid Inlet Detection_INT",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt2": {
+            "Bit Name": "RCV_NACK_INT",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt3": {
+            "Bit Name": "RCV_ACK_INT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt4": {
+            "Bit Name": "RCV_CUSTOMIZE_INT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt5": {
+            "Bit Name": "RCV_UART_REQUEST_INT",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt6": {
+            "Bit Name": "RCV_SD_INT",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt7": {
+            "Bit Name": "RCV_RESET_INT",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        }
+    },
+    "INT4": {
+        "addr": "0x37",
+        "reset": "0x00",
+        "description": "0: Not trigger\n1: Trigger",
+        "parameterCnt": 2,
+        "parameterCnt0": {
+            "Bit Name": "MIN_UCP_INT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[6:0]",
+            "Start": 0,
+            "End": 6,
+            "Mask": 127,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "MASK0": {
+        "addr": "0x50",
+        "reset": "0x00",
+        "description": "0: Not mask for INT pulse\n1: Mask",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "CHARGING STATUS INT_MASK",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt1": {
+            "Bit Name": "EOC_INT_MASK",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt2": {
+            "Bit Name": "PPM_INT_MASK",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt3": {
+            "Bit Name": "PG_INT_MASK",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt4": {
+            "Bit Name": "THERMAL_STAT_INT_MASK",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt5": {
+            "Bit Name": "DRC_STAT_INT_MASK",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt6": {
+            "Bit Name": "VINDPM_INT_MASK",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt7": {
+            "Bit Name": "TOP_OFF_TIMER_INT_MASK",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        }
+    },
+    "MASK1": {
+        "addr": "0x51",
+        "reset": "0x00",
+        "description": "0: Not mask for INT pulse\n1: Mask",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "VIN_FAULT_INT_MASK",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt1": {
+            "Bit Name": "THERMAL_SD_INT_MASK",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt2": {
+            "Bit Name": "BAT_FAULT_INT_MASK",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt3": {
+            "Bit Name": "SAFETY_TIMER_OUT_INT_MASK",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt4": {
+            "Bit Name": "NTC_FAULT_INT_MASK",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt5": {
+            "Bit Name": "DRC_iin_Ibat_current limit_INT_MASK",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt6": {
+            "Bit Name": "DRC_UC_INT_MASK",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt7": {
+            "Bit Name": "DRC_RCP_INT_MASK",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        }
+    },
+    "MASK2": {
+        "addr": "0x52",
+        "reset": "0x00",
+        "description": "0: Not mask for INT pulse\n1: Mask",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "PWR_2_COMM_INT_MASK",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt1": {
+            "Bit Name": "COMM_2_PWR_INT_MASK",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt2": {
+            "Bit Name": "ILLEGAL_POWER_INT_MASK",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt3": {
+            "Bit Name": "PLUG_OUT_INT_MASK",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt4": {
+            "Bit Name": "PLUG_IN_INT_MASK",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt5": {
+            "Bit Name": "BAT_SYS_PRE_INT_MASK",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt6": {
+            "Bit Name": "NTC_STAT_CHANGE_INT_MASK",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt7": {
+            "Bit Name": "WD_FAULT_INT_MASK",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        }
+    },
+    "MASK3": {
+        "addr": "0x53",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 7,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:6]",
+            "Start": 6,
+            "End": 7,
+            "Mask": 192,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RCV_NACK_INT_MASK",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt2": {
+            "Bit Name": "RCV_ACK_INT_MASK",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt3": {
+            "Bit Name": "RCV_CUSTOMIZE_INT_MASK",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt4": {
+            "Bit Name": "RCV_UART_REQUEST_INT_MASK",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt5": {
+            "Bit Name": "RCV_SD_INT_MASK",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt6": {
+            "Bit Name": "RCV_RESET_INT_MASK",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        }
+    },
+    "MASK4": {
+        "addr": "0x54",
+        "reset": "0x00",
+        "description": "0: Not mask for INT pulse\n1: Mask",
+        "parameterCnt": 2,
+        "parameterCnt0": {
+            "Bit Name": "MIN_UCP_INT_MASK",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[6:0]",
+            "Start": 0,
+            "End": 6,
+            "Mask": 127,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "WD_RESET": {
+        "addr": "0x55",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 2,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:1]",
+            "Start": 1,
+            "End": 7,
+            "Mask": 254,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt1": {
+            "Bit Name": "WD_RESET",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Normal\n1: Reset"
+        }
+    },
+    "CADC_BAT_H": {
+        "addr": "0x60",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_BAT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_BAT_L": {
+        "addr": "0x61",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_BAT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_BAT_H": {
+        "addr": "0x62",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_BAT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_BAT_L": {
+        "addr": "0x63",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_BAT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_IN_H": {
+        "addr": "0x64",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_IN",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_IN_L": {
+        "addr": "0x65",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_IN",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_NTC_H": {
+        "addr": "0x66",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_NTC",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_NTC_L": {
+        "addr": "0x67",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_NTC",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CC_CHG_H": {
+        "addr": "0x68",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CC_CHG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CC_CHG_L": {
+        "addr": "0x69",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CC_CHG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CC_DISCHG_H": {
+        "addr": "0x6A",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CC_DISCHG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CC_DISCHG_L": {
+        "addr": "0x6B",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CC_DISCHG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO1_H": {
+        "addr": "0x6C",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO1_L": {
+        "addr": "0x6D",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO2_H": {
+        "addr": "0x6E",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO2_L": {
+        "addr": "0x6F",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO3_H": {
+        "addr": "0x70",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO3_L": {
+        "addr": "0x71",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO4_H": {
+        "addr": "0x72",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO4_L": {
+        "addr": "0x73",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO5_H": {
+        "addr": "0x74",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO5_L": {
+        "addr": "0x75",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO6_H": {
+        "addr": "0x76",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO6_L": {
+        "addr": "0x77",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO7_H": {
+        "addr": "0x78",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO7_L": {
+        "addr": "0x79",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO8_H": {
+        "addr": "0x7A",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO8_L": {
+        "addr": "0x7B",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO9_H": {
+        "addr": "0x7C",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO9_L": {
+        "addr": "0x7D",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO10_H": {
+        "addr": "0x7E",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VBATADC_FIFO10_L": {
+        "addr": "0x7F",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBATADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO1_H": {
+        "addr": "0x80",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO1_L": {
+        "addr": "0x81",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO2_H": {
+        "addr": "0x82",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO2_L": {
+        "addr": "0x83",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO3_H": {
+        "addr": "0x84",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO3_L": {
+        "addr": "0x85",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO4_H": {
+        "addr": "0x86",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO4_L": {
+        "addr": "0x87",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO5_H": {
+        "addr": "0x88",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO5_L": {
+        "addr": "0x89",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO6_H": {
+        "addr": "0x8A",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO6_L": {
+        "addr": "0x8B",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO7_H": {
+        "addr": "0x8C",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO7_L": {
+        "addr": "0x8D",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO8_H": {
+        "addr": "0x8E",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO8_L": {
+        "addr": "0x8F",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO9_H": {
+        "addr": "0x90",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO9_L": {
+        "addr": "0x91",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO10_H": {
+        "addr": "0x92",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VINADC_FIFO10_L": {
+        "addr": "0x93",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VINADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO1_H": {
+        "addr": "0x94",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO1_L": {
+        "addr": "0x95",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO2_H": {
+        "addr": "0x96",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO2_L": {
+        "addr": "0x97",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO3_H": {
+        "addr": "0x98",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO3_L": {
+        "addr": "0x99",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO4_H": {
+        "addr": "0x9A",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO4_L": {
+        "addr": "0x9B",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO5_H": {
+        "addr": "0x9C",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO5_L": {
+        "addr": "0x9D",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO6_H": {
+        "addr": "0x9E",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO6_L": {
+        "addr": "0x9F",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO7_H": {
+        "addr": "0xA0",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO7_L": {
+        "addr": "0xA1",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO8_H": {
+        "addr": "0xA2",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO8_L": {
+        "addr": "0xA3",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO9_H": {
+        "addr": "0xA4",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO9_L": {
+        "addr": "0xA5",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO10_H": {
+        "addr": "0xA6",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_FIFO10_L": {
+        "addr": "0xA7",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO1_H": {
+        "addr": "0xA8",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO1_L": {
+        "addr": "0xA9",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO1",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO2_H": {
+        "addr": "0xAA",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO2_L": {
+        "addr": "0xAB",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO2",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO3_H": {
+        "addr": "0xAC",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO3_L": {
+        "addr": "0xAD",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO3",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO4_H": {
+        "addr": "0xAE",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO4_L": {
+        "addr": "0xAF",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO4",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO5_H": {
+        "addr": "0xB0",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO5_L": {
+        "addr": "0xB1",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO5",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO6_H": {
+        "addr": "0xB2",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO6_L": {
+        "addr": "0xB3",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO6",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO7_H": {
+        "addr": "0xB4",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO7_L": {
+        "addr": "0xB5",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO7",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO8_H": {
+        "addr": "0xB6",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO8_L": {
+        "addr": "0xB7",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO8",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO9_H": {
+        "addr": "0xB8",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO9_L": {
+        "addr": "0xB9",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO9",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO10_H": {
+        "addr": "0xBA",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TADC_FIFO10_L": {
+        "addr": "0xBB",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TADC_FIFO10",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "IC_TEMP_H": {
+        "addr": "0xBC",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IC_TEMP",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "IC_TEMP_L": {
+        "addr": "0xBD",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IC_TEMP",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_GAIN_REG_H": {
+        "addr": "0xBE",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_GAIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_GAIN_REG_L": {
+        "addr": "0xBF",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_GAIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_OFFSET_REG_H": {
+        "addr": "0xC0",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_OFFSET_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "VADC_OFFSET_REG_L": {
+        "addr": "0xC1",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VADC_OFFSET_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_GAIN_REG_H": {
+        "addr": "0xC2",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_GAIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_GAIN_REG_L": {
+        "addr": "0xC3",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_GAIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_OFFSET_REG_H": {
+        "addr": "0xC4",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_OFFSET_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "CADC_OFFSET_REG_L": {
+        "addr": "0xC5",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CADC_OFFSET_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "TEMP_HI_THRES_SET": {
+        "addr": "0xC6",
+        "reset": "0x82",
+        "description": "offset: 0\nstep: 1\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "EMP_HI_THRES_SET",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 0\nstep: 1\nunit:mV"
+        }
+    },
+    "TEMP_HI_THRES_CLEAR": {
+        "addr": "0xC7",
+        "reset": "0x94",
+        "description": "offset: 0\nstep: 1\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TEMP_HI_THRES_CLEAR",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 0\nstep: 1\nunit:mV"
+        }
+    },
+    "TEMP_LOW_THRES_SET": {
+        "addr": "0xC8",
+        "reset": "0x00",
+        "description": "offset: 1000\nstep: 3\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TEMP_LOW_THRES_SET",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 1000\nstep: 3\nunit:mV"
+        }
+    },
+    "TEMP_LOW_THRES_CLEAR": {
+        "addr": "0xC9",
+        "reset": "0x00",
+        "description": "offset: 900\nstep: 3\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "TEMP_LOW_THRES_CLEAR",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 900\nstep: 3\nunit:mV"
+        }
+    },
+    "VBAT_OVP_THRES_SET": {
+        "addr": "0xCA",
+        "reset": "0xE1",
+        "description": "offset: 3000\nstep: 8\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBAT_OVP_THRES_SET",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 3000\nstep: 8\nunit:mV"
+        }
+    },
+    "VBAT_OVP_THRES_CLEAR": {
+        "addr": "0xCB",
+        "reset": "0xD4",
+        "description": "offset: 3000\nstep: 8\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBAT_OVP_THRES_CLEAR",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 3000\nstep: 8\nunit:mV"
+        }
+    },
+    "VBAT_UVP_THRES_SET": {
+        "addr": "0xCC",
+        "reset": "0x19",
+        "description": "offset: 2100\nstep: 8\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBAT_UVP_THRES_SET",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 2100\nstep: 8\nunit:mV"
+        }
+    },
+    "VBAT_UVP_THRES_CLEAR": {
+        "addr": "0xCD",
+        "reset": "0x26",
+        "description": "offset: 2100\nstep: 8\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBAT_UVP_THRES_CLEAR",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 2100\nstep: 8\nunit:mV"
+        }
+    },
+    "AFE_TSHIPPING_SET": {
+        "addr": "0xCE",
+        "reset": "0x00",
+        "description": "offset: 5.625\nstep: 5.625\nunit:mins",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "AFE_TSHIPPING_SET",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 5.625\nstep: 5.625\nunit:mins"
+        }
+    },
+    "CC_MAX_THRESHOLD_SET": {
+        "addr": "0xCF",
+        "reset": "0x78",
+        "description": "offset: 0\nstep: 0.5\nunit:mins",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "CC_MAX_THRESHOLD",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 0\nstep: 0.5\nunit:mins"
+        }
+    },
+    "AFE_INTS1": {
+        "addr": "0xD0",
+        "reset": "0x00",
+        "description": "0: Not trigger\n1: Trigger",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "TEMP_HI_INT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt1": {
+            "Bit Name": "TEMP_LOW_INT",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt2": {
+            "Bit Name": "VBAT_OVP_INT",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt3": {
+            "Bit Name": "VBAT_UVP_INT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not trigger\n1: Trigger"
+        },
+        "parameterCnt4": {
+            "Bit Name": "IC_TEMP_INT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt5": {
+            "Bit Name": "RESERVED",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt6": {
+            "Bit Name": "CC_OVFLOW_INT",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt7": {
+            "Bit Name": "RESERVED",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "AFE_INTS2": {
+        "addr": "0xD1",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "AFE_STATS1": {
+        "addr": "0xD2",
+        "reset": "0x00",
+        "description": "0: AFE NOT in active mode\n1: AFE in active mode",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "ACT_STAT",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: AFE NOT in active mode\n1: AFE in active mode"
+        },
+        "parameterCnt1": {
+            "Bit Name": "LowPower_STAT",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: AFE NOT in LowPower mode\n1: AFE in LowPower mode"
+        },
+        "parameterCnt2": {
+            "Bit Name": "UltraLowPower_STAT",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: AFE NOT in UltraLowPower mode\n1: AFE in UltraLowPower mode"
+        },
+        "parameterCnt3": {
+            "Bit Name": "SHIPPING_STAT",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: AFE NOT in Shipping mode\n1: AFE in Shipping mode"
+        },
+        "parameterCnt4": {
+            "Bit Name": "CALIBRATION_STAT",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: AFE NOT in Calibration mode\n1: AFE in Calibration mode"
+        },
+        "parameterCnt5": {
+            "Bit Name": "BAT_PRES_STAT",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: AFE NOT in BAT Present mode\n1: AFE in BAT Present mode"
+        },
+        "parameterCnt6": {
+            "Bit Name": "RESET_FLAG_STAT",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: AFE NOT in RESET Flag mode\n1: AFE in RESET Flag mode"
+        },
+        "parameterCnt7": {
+            "Bit Name": "BAT_STAT",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "0: BAT NOT Plug-in or Plug-out\n1: BAT Plug-in or Plug-out"
+        }
+    },
+    "AFE_STATS2": {
+        "addr": "0xD3",
+        "reset": "0x00",
+        "description": "Reserved",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "AFE_EN_CTL1": {
+        "addr": "0xD4",
+        "reset": "0x00",
+        "description": "0: Disable\n1: Enable to perform one time Voltage  Sample",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "CADC_CALIBRATION_EN",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable to perform one time Voltage  Sample"
+        },
+        "parameterCnt1": {
+            "Bit Name": "VADC_CALIBRATION_EN",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable to perform one time Current Sample"
+        },
+        "parameterCnt2": {
+            "Bit Name": "ENTER_ACT_EN",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable enter active mode"
+        },
+        "parameterCnt3": {
+            "Bit Name": "EXIT_ACT_EN",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable exit active mode"
+        },
+        "parameterCnt4": {
+            "Bit Name": "ENTER_LowPower_EN",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable enter LowPower mode"
+        },
+        "parameterCnt5": {
+            "Bit Name": "EXIT_LowPower_EN",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable exit LowPower mode"
+        },
+        "parameterCnt6": {
+            "Bit Name": "ENTER_UltraLowPower_EN",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable enter UltraLowPower mode"
+        },
+        "parameterCnt7": {
+            "Bit Name": "EXIT_UltraLowPower_EN",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable exit UltraLowPower mode"
+        }
+    },
+    "AFE_EN_CTL2": {
+        "addr": "0xD5",
+        "reset": "0x01",
+        "description": "0: Disable\n1: Enable enter Calibration mode",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "ENTER_CALIBRATION_EN",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable enter Calibration mode"
+        },
+        "parameterCnt1": {
+            "Bit Name": "EXIT_CALIBRATION_EN",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable exit Calibration mode"
+        },
+        "parameterCnt2": {
+            "Bit Name": "ENTER_SHIPPING_EN",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable enter Shipping mode"
+        },
+        "parameterCnt3": {
+            "Bit Name": "EXIT_SHIPPING_EN",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable exit Shipping mode"
+        },
+        "parameterCnt4": {
+            "Bit Name": "CC_RESET_EN",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable Clear CC data"
+        },
+        "parameterCnt5": {
+            "Bit Name": "AFE_RESET_EN",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable RESET"
+        },
+        "parameterCnt6": {
+            "Bit Name": "VIT_RESET_EN",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable VADC/CADC/TADC RESET"
+        },
+        "parameterCnt7": {
+            "Bit Name": "AFE_EN",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable the AFE"
+        }
+    },
+    "AFE_EN_CTL3": {
+        "addr": "0xD6",
+        "reset": "0x1D",
+        "description": "0: Disable\n1: Enable the AFE 24Hours",
+        "parameterCnt": 8,
+        "parameterCnt0": {
+            "Bit Name": "AFE_24Hours_EN",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable the AFE 24Hours"
+        },
+        "parameterCnt1": {
+            "Bit Name": "BAT_RealtimePRES_EN",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt2": {
+            "Bit Name": "VADC_SAMPLE__EN",
+            "Bits": "[5:5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt3": {
+            "Bit Name": "CADC_SAMPLE__EN",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt4": {
+            "Bit Name": "TADC_NTC_SAMPLE_EN",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt5": {
+            "Bit Name": "IC_TEMP_SAMPLE_EN",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt6": {
+            "Bit Name": "CC_SAMPLE_EN",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt7": {
+            "Bit Name": "BAT_PRES_EN",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Disable\n1: Enable"
+        }
+    },
+    "AFE_MASK": {
+        "addr": "0xD7",
+        "reset": "0x00",
+        "description": "0: Not mask for INT pulse\n1: Mask",
+        "parameterCnt": 7,
+        "parameterCnt0": {
+            "Bit Name": "TEMP_HI_INT_MASK",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt1": {
+            "Bit Name": "TEMP_LOW_INT_MASK",
+            "Bits": "[6:6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt2": {
+            "Bit Name": "RESERVED",
+            "Bits": "[5:4]",
+            "Start": 4,
+            "End": 5,
+            "Mask": 48,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt3": {
+            "Bit Name": "IC_TEMP_INT_MASK",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt4": {
+            "Bit Name": "RESERVED",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt5": {
+            "Bit Name": "CC_OVFLOW_INT_MASK",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: Not mask for INT pulse\n1: Mask"
+        },
+        "parameterCnt6": {
+            "Bit Name": "RESERVED",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    }
+}

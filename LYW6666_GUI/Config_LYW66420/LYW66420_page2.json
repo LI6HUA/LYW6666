@@ -1,0 +1,482 @@
+{
+    "ADC_VBUS(0)": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "ADC_VBUS",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_VBUS(1)": {
+        "parameterCnt": 2,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Reserved",
+            "BitValue": "",
+            "Configuration": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "ADC_VBUS",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_IBUS(0)": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "ADC_IBUS",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_IBUS(1)": {
+        "parameterCnt": 2,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Reserved",
+            "BitValue": "",
+            "Configuration": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "ADC_IBUS",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_VBAT(0)": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "ADC_VBAT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_VBAT(1)": {
+        "parameterCnt": 2,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Reserved",
+            "BitValue": "",
+            "Configuration": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "ADC_VBAT",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_IBAT(0)": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "ADC_IBAT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_IBAT(1)": {
+        "parameterCnt": 2,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Reserved",
+            "BitValue": "",
+            "Configuration": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "ADC_IBAT",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "VTS_ADC": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "VTS_ADC",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Measurent the voltage at TS pin.",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_TDIE": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "TDIE_ADC",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "TDIE_ADC=0.9775*TDIE[7:0]-49.084\u00b0C",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_VSYS(0)": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "ADC_VSYS",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_VSYS(1)": {
+        "parameterCnt": 2,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Reserved",
+            "BitValue": "",
+            "Configuration": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "ADC_VSYS",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_PMID(0)": {
+        "parameterCnt": 1,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "ADC_VPMID",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_PMID(1)": {
+        "parameterCnt": 2,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "RESERVED",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Reserved",
+            "BitValue": "",
+            "Configuration": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "ADC_VPMID",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_CTRL(0)": {
+        "parameterCnt": 4,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "TDIE_ADC_EN",
+            "Bits": "[7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt1": {
+            "Bit Name": "VTS_ADC_EN",
+            "Bits": "[6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt2": {
+            "Bit Name": "IBAT_DIR_CFG",
+            "Bits": "[5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "DEFAULT": 0,
+            "UI_Type": 0,
+            "Description": "0: Only CHG\n1: CHG&DCHG",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Only CHG\nCHG&DCHG"
+        },
+        "parameterCnt3": {
+            "Bit Name": "RESERVED",
+            "Bits": "[4:0]",
+            "Start": 0,
+            "End": 4,
+            "Mask": 31,
+            "Type": "R",
+            "DEFAULT": 0,
+            "UI_Type": 1,
+            "Description": "Reserved",
+            "BitValue": "",
+            "Configuration": ""
+        }
+    },
+    "ADC_CTRL(1)": {
+        "parameterCnt": 8,
+        "regDecrip": "",
+        "parameterCnt0": {
+            "Bit Name": "ADC_EN",
+            "Bits": "[7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "DEFAULT": 0,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt1": {
+            "Bit Name": "ADC_MODE",
+            "Bits": "[6]",
+            "Start": 6,
+            "End": 6,
+            "Mask": 64,
+            "Type": "RW",
+            "DEFAULT": 0,
+            "UI_Type": 0,
+            "Description": "0: Continueous\n1: One-shot",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Continueous\nOne-shot"
+        },
+        "parameterCnt2": {
+            "Bit Name": "VBUS_ADC_EN",
+            "Bits": "[5]",
+            "Start": 5,
+            "End": 5,
+            "Mask": 32,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt3": {
+            "Bit Name": "IBUS_ADC_EN",
+            "Bits": "[4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt4": {
+            "Bit Name": "VBAT_ADC_EN",
+            "Bits": "[3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt5": {
+            "Bit Name": "IBAT_ADC_EN",
+            "Bits": "[2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt6": {
+            "Bit Name": "VPMID_ADC_EN",
+            "Bits": "[1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        },
+        "parameterCnt7": {
+            "Bit Name": "VSYS_ADC_EN",
+            "Bits": "[0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "DEFAULT": 1,
+            "UI_Type": 0,
+            "Description": "0: Disable\n1: Enable",
+            "BitValue": "0x0\n0x1",
+            "Configuration": "Disable\nEnable"
+        }
+    }
+}

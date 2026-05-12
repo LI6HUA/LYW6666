@@ -1,0 +1,376 @@
+{
+    "PRODUCT_ID": {
+        "addr": "0x00",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "MAF_ID",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        },
+        "parameterCnt1": {
+            "Bit Name": "MAJOR_ID",
+            "Bits": "[3:2]",
+            "Start": 2,
+            "End": 3,
+            "Mask": 12,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        },
+        "parameterCnt2": {
+            "Bit Name": "MINOR_ID",
+            "Bits": "[1:0]",
+            "Start": 0,
+            "End": 1,
+            "Mask": 3,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "DEVICE_ID": {
+        "addr": "0x01",
+        "reset": "0x00",
+        "description": "",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "DEVICE_ID",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": ""
+        }
+    },
+    "ADDR": {
+        "addr": "0x02",
+        "reset": "0xE0",
+        "description": "I²C address default: 111 (07H)\n001: 01H\n010: 02H\n011: 03H\n100: 04H\n101: 05H\n110: 06H\n111: 07H",
+        "parameterCnt": 2,
+        "parameterCnt0": {
+            "Bit Name": "Address",
+            "Bits": "[7:5]",
+            "Start": 5,
+            "End": 7,
+            "Mask": 224,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "I²C address default: 111 (07H)\n001: 01H\n010: 02H\n011: 03H\n100: 04H\n101: 05H\n110: 06H\n111: 07H"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[4:0]",
+            "Start": 0,
+            "End": 4,
+            "Mask": 31,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        }
+    },
+    "CHG_INPUT1": {
+        "addr": "0x10",
+        "reset": "0x14",
+        "description": "offset: 3.58\nstep: 0.05\nunit:V",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 3.58\nstep: 0.05\nunit:V"
+        }
+    },
+    "CHG_INPUT2": {
+        "addr": "0x11",
+        "reset": "0x2A",
+        "description": "offset: 20\nstep: 15\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IIN_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 20\nstep: 15\nunit:mA"
+        }
+    },
+    "IIN_LIMIT": {
+        "addr": "0x12",
+        "reset": "0x2A",
+        "description": "offset: 20\nstep: 15\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IIN_LIMIT",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 20\nstep: 15\nunit:mA"
+        }
+    },
+    "CHG_IPRE_CHG": {
+        "addr": "0x13",
+        "reset": "0x02",
+        "description": "offset: 1\nstep: 1\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "IPRE_CHG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 1\nstep: 1\nunit:mA"
+        }
+    },
+    "CHG_ITERM": {
+        "addr": "0x14",
+        "reset": "0x02",
+        "description": "offset: 1\nstep: 1\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "ITERM",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 1\nstep: 1\nunit:mA"
+        }
+    },
+    "CHG_CC": {
+        "addr": "0x15",
+        "reset": "0x3F",
+        "description": "offset: 2\nstep: 2\nunit:mA",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "ICC",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 2\nstep: 2\nunit:mA"
+        }
+    },
+    "CHG_CV": {
+        "addr": "0x16",
+        "reset": "0xC8",
+        "description": "00: 2.5V\n01: 2.7V\n10: 2.8V\n11: 3.0V",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "VPRE",
+            "Bits": "[7:6]",
+            "Start": 6,
+            "End": 7,
+            "Mask": 192,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 2.5V\n01: 2.7V\n10: 2.8V\n11: 3.0V"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[5:4]",
+            "Start": 4,
+            "End": 5,
+            "Mask": 48,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt2": {
+            "Bit Name": "VSYS_REG",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 4.2\nstep: 0.05\nunit:V"
+        }
+    },
+    "CHG_VBAT": {
+        "addr": "0x17",
+        "reset": "0x78",
+        "description": "offset: 3.6\nstep: 0.005\nunit:mV",
+        "parameterCnt": 1,
+        "parameterCnt0": {
+            "Bit Name": "VBAT_REG",
+            "Bits": "[7:0]",
+            "Start": 0,
+            "End": 7,
+            "Mask": 255,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 3.6\nstep: 0.005\nunit:mV"
+        }
+    },
+    "CHG_CFG1": {
+        "addr": "0x18",
+        "reset": "0x89",
+        "description": "0: 100mV\n1: 200mV",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "VRECHG",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: 100mV\n1: 200mV"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[6:4]",
+            "Start": 4,
+            "End": 6,
+            "Mask": 112,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt2": {
+            "Bit Name": "IDISCHARGE",
+            "Bits": "[3:0]",
+            "Start": 0,
+            "End": 3,
+            "Mask": 15,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset: 200\nstep: 200\nunit:mA"
+        }
+    },
+    "TTOPOFF_UCP": {
+        "addr": "0x19",
+        "reset": "0x42",
+        "description": "offset:0\nstep: 5\nunit:mins",
+        "parameterCnt": 3,
+        "parameterCnt0": {
+            "Bit Name": "TTOP_OFF",
+            "Bits": "[7:4]",
+            "Start": 4,
+            "End": 7,
+            "Mask": 240,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "offset:0\nstep: 5\nunit:mins"
+        },
+        "parameterCnt1": {
+            "Bit Name": "RESERVED",
+            "Bits": "[3:1]",
+            "Start": 1,
+            "End": 3,
+            "Mask": 14,
+            "Type": "R",
+            "UI_Type": "QComboBox",
+            "Description": "Reserved"
+        },
+        "parameterCnt2": {
+            "Bit Name": "IUCP",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "0: 15mA\n1: 30mA"
+        }
+    },
+    "EN_CTL": {
+        "addr": "0x1A",
+        "reset": "0xF8",
+        "description": "0: Disable thermal loop\n1: Enable thermal loop",
+        "parameterCnt": 7,
+        "parameterCnt0": {
+            "Bit Name": "EN_THERMAL",
+            "Bits": "[7:7]",
+            "Start": 7,
+            "End": 7,
+            "Mask": 128,
+            "Type": "RW",
+            "UI_Type": "QCheckBox",
+            "Description": "0: Disable thermal loop\n1: Enable thermal loop"
+        },
+        "parameterCnt1": {
+            "Bit Name": "TJEG",
+            "Bits": "[6:5]",
+            "Start": 5,
+            "End": 6,
+            "Mask": 96,
+            "Type": "RW",
+            "UI_Type": "QComboBox",
+            "Description": "00: 50℃\n01: 60℃\n10: 70℃\n11: 80℃"
+        },
+        "parameterCnt2": {
+            "Bit Name": "EN_NTC",
+            "Bits": "[4:4]",
+            "Start": 4,
+            "End": 4,
+            "Mask": 16,
+            "Type": "RW",
+            "UI_Type": "QCheckBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt3": {
+            "Bit Name": "EN_TERM",
+            "Bits": "[3:3]",
+            "Start": 3,
+            "End": 3,
+            "Mask": 8,
+            "Type": "RW",
+            "UI_Type": "QCheckBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt4": {
+            "Bit Name": "TERM_TMR",
+            "Bits": "[2:2]",
+            "Start": 2,
+            "End": 2,
+            "Mask": 4,
+            "Type": "RW",
+            "UI_Type": "QCheckBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt5": {
+            "Bit Name": "EN_ICC_2X",
+            "Bits": "[1:1]",
+            "Start": 1,
+            "End": 1,
+            "Mask": 2,
+            "Type": "RW",
+            "UI_Type": "QCheckBox",
+            "Description": "0: Disable\n1: Enable"
+        },
+        "parameterCnt6": {
+            "Bit Name": "EN_IIN_REG_2X",
+            "Bits": "[0:0]",
+            "Start": 0,
+            "End": 0,
+            "Mask": 1,
+            "Type": "RW",
+            "UI_Type": "QCheckBox",
+            "Description": "0: Disable\n1: Enable"
+        }
+    }
+}
